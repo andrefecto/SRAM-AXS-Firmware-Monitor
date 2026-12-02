@@ -24,7 +24,7 @@
     <published>2026-09-03T14:01:28Z</published>
     <link rel="alternate" href="https://api.axs.sram.com/firmware-service/v2/firmware/1075/2.55.8"/>
     <author><name>SRAM AXS Firmware Monitor</name></author>
-    <summary type="html">&lt;p&gt;&lt;strong&gt;GX RD&lt;/strong&gt; &lt;code&gt;RD-GX-E-B1&lt;/code&gt; — firmware 2.55.8&lt;/p&gt;&lt;p&gt;Part: RD TopGun T3&lt;/p&gt;&lt;p&gt;Please ensure your AXS App and Karoo Bike Computer are on the latest version  before installing this Device Firmware Update.
+    <summary type="html">&lt;p&gt;&lt;strong&gt;GX RD&lt;/strong&gt; &lt;code&gt;RD-GX-E-B1&lt;/code&gt; — firmware 2.55.8&lt;/p&gt;&lt;p&gt;Part: GX RD&lt;/p&gt;&lt;p&gt;Please ensure your AXS App and Karoo Bike Computer are on the latest version  before installing this Device Firmware Update.
     - This firmware update supports future product integration.&lt;/p&gt;&lt;p&gt;Released: 2026-09-03&lt;/p&gt;</summary>
   </entry>
   <entry>
@@ -54,7 +54,7 @@
     <published>2026-08-26T13:58:52Z</published>
     <link rel="alternate" href="https://api.axs.sram.com/firmware-service/v2/firmware/1075/2.55.12"/>
     <author><name>SRAM AXS Firmware Monitor</name></author>
-    <summary type="html">&lt;p&gt;&lt;strong&gt;GX RD&lt;/strong&gt; &lt;code&gt;RD-GX-E-B1&lt;/code&gt; — firmware 2.55.12&lt;/p&gt;&lt;p&gt;Part: RD TopGun T3&lt;/p&gt;&lt;p&gt;Please ensure your AXS App and Karoo Bike Computer are on the latest version before installing this Device Firmware Update.
+    <summary type="html">&lt;p&gt;&lt;strong&gt;GX RD&lt;/strong&gt; &lt;code&gt;RD-GX-E-B1&lt;/code&gt; — firmware 2.55.12&lt;/p&gt;&lt;p&gt;Part: GX RD&lt;/p&gt;&lt;p&gt;Please ensure your AXS App and Karoo Bike Computer are on the latest version before installing this Device Firmware Update.
      - This firmware update improves the positioning accuracy of the rear derailleur.&lt;/p&gt;&lt;p&gt;Released: 2026-08-26&lt;/p&gt;</summary>
   </entry>
   <entry>
@@ -74,7 +74,7 @@
     <published>2026-06-23T17:04:05Z</published>
     <link rel="alternate" href="https://api.axs.sram.com/firmware-service/v2/firmware/1075/2.55.6"/>
     <author><name>SRAM AXS Firmware Monitor</name></author>
-    <summary type="html">&lt;p&gt;&lt;strong&gt;GX RD&lt;/strong&gt; &lt;code&gt;RD-GX-E-B1&lt;/code&gt; — firmware 2.55.6&lt;/p&gt;&lt;p&gt;Part: RD TopGun T3&lt;/p&gt;&lt;p&gt;Please ensure your AXS App and Karoo Bike Computer are on the latest version  before installing this Device Firmware Update.
+    <summary type="html">&lt;p&gt;&lt;strong&gt;GX RD&lt;/strong&gt; &lt;code&gt;RD-GX-E-B1&lt;/code&gt; — firmware 2.55.6&lt;/p&gt;&lt;p&gt;Part: GX RD&lt;/p&gt;&lt;p&gt;Please ensure your AXS App and Karoo Bike Computer are on the latest version  before installing this Device Firmware Update.
      - This firmware update contains minor bug fixes, platform updates, future product support, and reliability improvements.&lt;/p&gt;&lt;p&gt;Released: 2026-06-23&lt;/p&gt;</summary>
   </entry>
   <entry>
@@ -104,7 +104,7 @@
     <published>2026-03-04T19:43:15Z</published>
     <link rel="alternate" href="https://api.axs.sram.com/firmware-service/v2/firmware/1075/2.54.9"/>
     <author><name>SRAM AXS Firmware Monitor</name></author>
-    <summary type="html">&lt;p&gt;&lt;strong&gt;GX RD&lt;/strong&gt; &lt;code&gt;RD-GX-E-B1&lt;/code&gt; — firmware 2.54.9&lt;/p&gt;&lt;p&gt;Part: RD TopGun T3&lt;/p&gt;&lt;p&gt;Please ensure your AXS App is on the latest version  before installing this Device Firmware Update.
+    <summary type="html">&lt;p&gt;&lt;strong&gt;GX RD&lt;/strong&gt; &lt;code&gt;RD-GX-E-B1&lt;/code&gt; — firmware 2.54.9&lt;/p&gt;&lt;p&gt;Part: GX RD&lt;/p&gt;&lt;p&gt;Please ensure your AXS App is on the latest version  before installing this Device Firmware Update.
      - Minor Bugfix and reliability improvement.&lt;/p&gt;&lt;p&gt;Released: 2026-03-04&lt;/p&gt;</summary>
   </entry>
   <entry>
@@ -126,7 +126,7 @@
     <published>2025-12-15T14:37:58Z</published>
     <link rel="alternate" href="https://api.axs.sram.com/firmware-service/v2/firmware/1075/2.54.6"/>
     <author><name>SRAM AXS Firmware Monitor</name></author>
-    <summary type="html">&lt;p&gt;&lt;strong&gt;GX RD&lt;/strong&gt; &lt;code&gt;RD-GX-E-B1&lt;/code&gt; — firmware 2.54.6&lt;/p&gt;&lt;p&gt;Part: RD TopGun T3&lt;/p&gt;&lt;p&gt;Please ensure your AXS App and Karoo Bike Computer are on the latest version  before installing this Device Firmware Update.
+    <summary type="html">&lt;p&gt;&lt;strong&gt;GX RD&lt;/strong&gt; &lt;code&gt;RD-GX-E-B1&lt;/code&gt; — firmware 2.54.6&lt;/p&gt;&lt;p&gt;Part: GX RD&lt;/p&gt;&lt;p&gt;Please ensure your AXS App and Karoo Bike Computer are on the latest version  before installing this Device Firmware Update.
 
 * This firmware supports SRAM's next generation Bluetooth protocol, SB2, which improves BLE communication between AXS components, the AXS App, and Karoo bike computers. All older generation AXS components, SB1, are also supported.
 * This firmware expands the outboard MicroAdjust trim range of GX and S1000 Eagle Transmission derailleurs from 14 to 23 positions allowing you to further optimize shift performance.&lt;/p&gt;&lt;p&gt;Released: 2025-12-15&lt;/p&gt;</summary>
@@ -159,7 +159,7 @@
     <published>2025-09-19T12:09:01Z</published>
     <link rel="alternate" href="https://api.axs.sram.com/firmware-service/v2/firmware/1075/2.53.8"/>
     <author><name>SRAM AXS Firmware Monitor</name></author>
-    <summary type="html">&lt;p&gt;&lt;strong&gt;GX RD&lt;/strong&gt; &lt;code&gt;RD-GX-E-B1&lt;/code&gt; — firmware 2.53.8&lt;/p&gt;&lt;p&gt;Part: RD TopGun T3&lt;/p&gt;&lt;p&gt;Please ensure your AXS App is on the latest version from the app store to activate the following enhancements. 
+    <summary type="html">&lt;p&gt;&lt;strong&gt;GX RD&lt;/strong&gt; &lt;code&gt;RD-GX-E-B1&lt;/code&gt; — firmware 2.53.8&lt;/p&gt;&lt;p&gt;Part: GX RD&lt;/p&gt;&lt;p&gt;Please ensure your AXS App is on the latest version from the app store to activate the following enhancements. 
 
     -This firmware update contains reduced Cassette Mapping shift intervals for multi-shift.&lt;/p&gt;&lt;p&gt;Released: 2025-09-19&lt;/p&gt;</summary>
   </entry>
@@ -188,7 +188,7 @@
     <published>2025-09-09T13:34:51Z</published>
     <link rel="alternate" href="https://api.axs.sram.com/firmware-service/v2/firmware/1075/2.53.1"/>
     <author><name>SRAM AXS Firmware Monitor</name></author>
-    <summary type="html">&lt;p&gt;&lt;strong&gt;GX RD&lt;/strong&gt; &lt;code&gt;RD-GX-E-B1&lt;/code&gt; — firmware 2.53.1&lt;/p&gt;&lt;p&gt;Part: RD TopGun T3&lt;/p&gt;&lt;p&gt;Please ensure your AXS App is on the latest version from the app store to activate the following improvements.  This firmware update contains minor bug fixes, platform updates, future product support, and reliability improvements.&lt;/p&gt;&lt;p&gt;Released: 2025-09-09&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;&lt;strong&gt;GX RD&lt;/strong&gt; &lt;code&gt;RD-GX-E-B1&lt;/code&gt; — firmware 2.53.1&lt;/p&gt;&lt;p&gt;Part: GX RD&lt;/p&gt;&lt;p&gt;Please ensure your AXS App is on the latest version from the app store to activate the following improvements.  This firmware update contains minor bug fixes, platform updates, future product support, and reliability improvements.&lt;/p&gt;&lt;p&gt;Released: 2025-09-09&lt;/p&gt;</summary>
   </entry>
   <entry>
     <title>GX RD (RD-GX-1E-A1) — firmware 2.53.1</title>
@@ -215,7 +215,7 @@
     <published>2024-12-13T11:25:30Z</published>
     <link rel="alternate" href="https://api.axs.sram.com/firmware-service/v2/firmware/1075/2.49.8"/>
     <author><name>SRAM AXS Firmware Monitor</name></author>
-    <summary type="html">&lt;p&gt;&lt;strong&gt;GX RD&lt;/strong&gt; &lt;code&gt;RD-GX-E-B1&lt;/code&gt; — firmware 2.49.8&lt;/p&gt;&lt;p&gt;Part: RD TopGun T3&lt;/p&gt;&lt;p&gt;Platform updates, future product support, and reliability improvements&lt;/p&gt;&lt;p&gt;Released: 2024-12-13&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;&lt;strong&gt;GX RD&lt;/strong&gt; &lt;code&gt;RD-GX-E-B1&lt;/code&gt; — firmware 2.49.8&lt;/p&gt;&lt;p&gt;Part: GX RD&lt;/p&gt;&lt;p&gt;Platform updates, future product support, and reliability improvements&lt;/p&gt;&lt;p&gt;Released: 2024-12-13&lt;/p&gt;</summary>
   </entry>
   <entry>
     <title>GX RD (RD-GX-E-B1) — firmware 2.49.1</title>
@@ -224,7 +224,7 @@
     <published>2024-05-29T21:00:03Z</published>
     <link rel="alternate" href="https://api.axs.sram.com/firmware-service/v2/firmware/1075/2.49.1"/>
     <author><name>SRAM AXS Firmware Monitor</name></author>
-    <summary type="html">&lt;p&gt;&lt;strong&gt;GX RD&lt;/strong&gt; &lt;code&gt;RD-GX-E-B1&lt;/code&gt; — firmware 2.49.1&lt;/p&gt;&lt;p&gt;Part: RD TopGun T3&lt;/p&gt;&lt;p&gt;* Minor Bug Fixes, Platform updates and reliability improvements 
+    <summary type="html">&lt;p&gt;&lt;strong&gt;GX RD&lt;/strong&gt; &lt;code&gt;RD-GX-E-B1&lt;/code&gt; — firmware 2.49.1&lt;/p&gt;&lt;p&gt;Part: GX RD&lt;/p&gt;&lt;p&gt;* Minor Bug Fixes, Platform updates and reliability improvements 
 * Default shift assignment added for wireless blips&lt;/p&gt;&lt;p&gt;Released: 2024-05-29&lt;/p&gt;</summary>
   </entry>
   <entry>
@@ -234,7 +234,7 @@
     <published>2024-02-20T00:32:15Z</published>
     <link rel="alternate" href="https://api.axs.sram.com/firmware-service/v2/firmware/1075/2.48.0"/>
     <author><name>SRAM AXS Firmware Monitor</name></author>
-    <summary type="html">&lt;p&gt;&lt;strong&gt;GX RD&lt;/strong&gt; &lt;code&gt;RD-GX-E-B1&lt;/code&gt; — firmware 2.48.0&lt;/p&gt;&lt;p&gt;Part: RD TopGun T3&lt;/p&gt;&lt;p&gt;Platform updates, future product support, and reliability improvements.&lt;/p&gt;&lt;p&gt;Released: 2024-02-20&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;&lt;strong&gt;GX RD&lt;/strong&gt; &lt;code&gt;RD-GX-E-B1&lt;/code&gt; — firmware 2.48.0&lt;/p&gt;&lt;p&gt;Part: GX RD&lt;/p&gt;&lt;p&gt;Platform updates, future product support, and reliability improvements.&lt;/p&gt;&lt;p&gt;Released: 2024-02-20&lt;/p&gt;</summary>
   </entry>
   <entry>
     <title>GX RD (RD-GX-1E-A1) — firmware 2.48.0</title>
@@ -252,7 +252,7 @@
     <published>2023-11-08T01:39:11Z</published>
     <link rel="alternate" href="https://api.axs.sram.com/firmware-service/v2/firmware/1075/2.46.8"/>
     <author><name>SRAM AXS Firmware Monitor</name></author>
-    <summary type="html">&lt;p&gt;&lt;strong&gt;GX RD&lt;/strong&gt; &lt;code&gt;RD-GX-E-B1&lt;/code&gt; — firmware 2.46.8&lt;/p&gt;&lt;p&gt;Part: RD TopGun T3&lt;/p&gt;&lt;p&gt;Platform updates, future product support, and reliability improvements.&lt;/p&gt;&lt;p&gt;Released: 2023-11-08&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;&lt;strong&gt;GX RD&lt;/strong&gt; &lt;code&gt;RD-GX-E-B1&lt;/code&gt; — firmware 2.46.8&lt;/p&gt;&lt;p&gt;Part: GX RD&lt;/p&gt;&lt;p&gt;Platform updates, future product support, and reliability improvements.&lt;/p&gt;&lt;p&gt;Released: 2023-11-08&lt;/p&gt;</summary>
   </entry>
   <entry>
     <title>GX RD (RD-GX-1E-A1) — firmware 2.46.5</title>
@@ -270,7 +270,7 @@
     <published>2023-03-01T16:28:40Z</published>
     <link rel="alternate" href="https://api.axs.sram.com/firmware-service/v2/firmware/1075/2.43.2"/>
     <author><name>SRAM AXS Firmware Monitor</name></author>
-    <summary type="html">&lt;p&gt;&lt;strong&gt;GX RD&lt;/strong&gt; &lt;code&gt;RD-GX-E-B1&lt;/code&gt; — firmware 2.43.2&lt;/p&gt;&lt;p&gt;Part: RD TopGun T3&lt;/p&gt;&lt;p&gt;General bug fixes and reliability improvements.&lt;/p&gt;&lt;p&gt;Released: 2023-03-01&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;&lt;strong&gt;GX RD&lt;/strong&gt; &lt;code&gt;RD-GX-E-B1&lt;/code&gt; — firmware 2.43.2&lt;/p&gt;&lt;p&gt;Part: GX RD&lt;/p&gt;&lt;p&gt;General bug fixes and reliability improvements.&lt;/p&gt;&lt;p&gt;Released: 2023-03-01&lt;/p&gt;</summary>
   </entry>
   <entry>
     <title>GX RD (RD-GX-1E-A1) — firmware 2.43.2</title>
